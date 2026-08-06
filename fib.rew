@@ -1,0 +1,10 @@
+# Recursive fibonacci — exercises nested call frames under reversal.
+fn fib(n) {
+  if n < 2 { return n }
+  return fib(n - 1) + fib(n - 2)
+}
+let k = 0
+while k <= 10 {
+  print fib(k)
+  k = k + 1
+}
